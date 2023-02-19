@@ -1,6 +1,3 @@
-# Welcome to the BankSystem wiki!
-
-
 ## What is this project?
 This project is created for working with a database that simulates a bank. 
 
