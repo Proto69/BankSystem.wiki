@@ -1,1 +1,1 @@
-## This project is just for testing and not a serious one!
+## This is a simple project and is used for testing out things!
